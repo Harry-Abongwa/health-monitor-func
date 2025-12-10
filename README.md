@@ -41,9 +41,8 @@ All executions are written to **Application Insights**, where you can query, fil
 
 ---
 
-## 🗂 Project structure
-
-```text
+🗂 Project structure
+```
 health-monitor-func/
 │
 ├── function_app.py          # Main Python app using new Functions programming model
@@ -55,10 +54,12 @@ health-monitor-func/
 └── docs/                    # (optional) diagrams & screenshots
     ├── architecture.png
     └── screenshots/
-        └── app_insights_logs.png
-        ## 📊 Application Insights – Monitoring Output
+        └── app_insights_dark.png
+```
 
-Below is a real execution screenshot from Application Insights (dark mode), showing the
+## 📊 Application Insights – Monitoring Output
+
+Below is a real execution screenshot from Application Insights (dark mode), showing the  
 timer-triggered function running every 5 minutes and logging request duration metrics.
 
 <p align="center">
